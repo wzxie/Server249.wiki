@@ -14,6 +14,6 @@
 
 [7. 简单易用的module工具](https://github.com/wzxie/Server249/wiki/7.-%E7%AE%80%E5%8D%95%E6%98%93%E7%94%A8%E7%9A%84module%E5%B7%A5%E5%85%B7)
 
-[8. 服务器R]()
+[8. Rstudio-server](https://github.com/wzxie/Server249/wiki/8.-Rstudio%E2%80%90server)
 
 [9. 常见问题（FAQ）]()
