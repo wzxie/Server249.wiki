@@ -6,7 +6,7 @@
 
 [3. 网络拓扑](https://github.com/wzxie/Server249/wiki/3.-%E7%BD%91%E7%BB%9C%E6%8B%93%E6%89%91)
 
-[4. 使用规范]()
+[4. 使用规范](https://github.com/wzxie/Server249/wiki/4.-%E4%BD%BF%E7%94%A8%E8%A7%84%E8%8C%83)
 
 [5. 集群登录]()
 
