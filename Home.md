@@ -1,1 +1,4 @@
-Welcome to the Server249 wiki!
+# 目录
+## [1. 服务器架构](url)
+
+
