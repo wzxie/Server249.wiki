@@ -8,7 +8,7 @@
 
 [4. 使用规范](https://github.com/wzxie/Server249/wiki/4.-%E4%BD%BF%E7%94%A8%E8%A7%84%E8%8C%83)
 
-[5. 集群登录]()
+[5. 用户资源限制](https://github.com/wzxie/Server249/wiki/5.-%E7%94%A8%E6%88%B7%E8%B5%84%E6%BA%90%E9%99%90%E5%88%B6)
 
 [6. Slurm队列调度系统]()
 
