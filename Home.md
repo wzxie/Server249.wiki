@@ -10,12 +10,10 @@
 
 [5. 用户资源限制](https://github.com/wzxie/Server249/wiki/5.-%E7%94%A8%E6%88%B7%E8%B5%84%E6%BA%90%E9%99%90%E5%88%B6)
 
-[6. Slurm队列调度系统]()
+[6. Slurm队列调度系统](https://github.com/wzxie/Server249/wiki/6.-Slurm%E9%98%9F%E5%88%97%E8%B0%83%E5%BA%A6%E7%B3%BB%E7%BB%9F)
 
-[7. 简单易用的module工具]()
+[7. 简单易用的module工具](https://github.com/wzxie/Server249/wiki/7.-%E7%AE%80%E5%8D%95%E6%98%93%E7%94%A8%E7%9A%84module%E5%B7%A5%E5%85%B7)
 
 [8. 服务器R]()
-        http://202.206.104.249:38787/
-        wzxie, wzxie_206043
 
 [9. 常见问题（FAQ）]()
