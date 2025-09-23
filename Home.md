@@ -4,6 +4,8 @@
 
 [2. 集群配置](https://github.com/wzxie/Server249/wiki/2.-%E9%9B%86%E7%BE%A4%E9%85%8D%E7%BD%AE)
 
-[3. Slurm队列调度系统]()
+[3. 网络拓扑](https://github.com/wzxie/Server249/wiki/3.-%E7%BD%91%E7%BB%9C%E6%8B%93%E6%89%91)
+
+[4. Slurm队列调度系统]()
 
 
