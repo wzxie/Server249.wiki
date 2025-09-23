@@ -6,6 +6,8 @@
 
 [3. 网络拓扑](https://github.com/wzxie/Server249/wiki/3.-%E7%BD%91%E7%BB%9C%E6%8B%93%E6%89%91)
 
+[4. 登录集群登录]()
+
 [4. Slurm队列调度系统]()
 
 
