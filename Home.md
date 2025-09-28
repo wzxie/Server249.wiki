@@ -12,7 +12,7 @@
 
 [6. Slurm队列调度系统](https://github.com/wzxie/Server249/wiki/6.-Slurm%E9%98%9F%E5%88%97%E8%B0%83%E5%BA%A6%E7%B3%BB%E7%BB%9F)
 
-[7. 简单易用的module工具](https://github.com/wzxie/Server249/wiki/7.-%E7%AE%80%E5%8D%95%E6%98%93%E7%94%A8%E7%9A%84module%E5%B7%A5%E5%85%B7)
+[7. module环境管理工具](https://github.com/wzxie/Server249/wiki/7.-%E7%AE%80%E5%8D%95%E6%98%93%E7%94%A8%E7%9A%84module%E5%B7%A5%E5%85%B7)
 
 [8. Rstudio-server](https://github.com/wzxie/Server249/wiki/8.-Rstudio%E2%80%90server)
 
